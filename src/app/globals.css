@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --brand-red: #e63946;
+  --brand-black: #212529;
+  --brand-on-black: #cbcfd2;
+  --brand-background: #f8f9fa;
+  --brand-hero: #0b0d11;
+  --section-glow-background: radial-gradient(circle, var(--brand-red) 0%, #5f181d 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #212529;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading {
+  font-family: var(--font-poppins), "Poppins Fallback", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), "Poppins Fallback", Arial, sans-serif;
+}
+
+.cta-button {
+  container-type: inline-size;
+}
+
+.cta-button-label {
+  font-size: clamp(0.625rem, 5cqi, 0.8125rem);
+}
+
+.responsive-section-title {
+  font-size: 30px;
+  line-height: 36px;
+}
+
+@media (min-width: 640px) {
+  .responsive-section-title {
+    font-size: 48px;
+    line-height: 48px;
+  }
+}
+
+.section-shell {
+  padding-left: 5%;
+  padding-right: 5%;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+@keyframes marquee-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 30s linear infinite;
+}
+
+.animate-marquee-left:hover {
+  animation-play-state: paused;
+}
+
+.about-team-carousel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.about-team-carousel::-webkit-scrollbar {
+  display: none;
+}
